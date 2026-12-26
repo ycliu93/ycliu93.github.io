@@ -1,581 +1,380 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <title>Yen-Cheng Liu</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="assets/css/bootstrap.css" rel="stylesheet">
-
-
-  <!-- Custom styles for this template -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
-  <script src="assets/js/hover.zoom.js"></script>
-  <script src="assets/js/hover.zoom.conf.js"></script>
-
-  <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-  <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
-    <![endif]-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yen-Cheng Liu builds foundation models for images and video. Explore MAI-Image at Microsoft AI and Movie Gen at Meta.">
+  <title>Yen-Cheng Liu — Work &amp; Research</title>
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch { /* Storage may be disabled. */ }
+  </script>
+  <script src="assets/js/home.js" defer></script>
 </head>
 
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="up-right" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h18m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="expand" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M10 20H4v-6M20 4l-6 6M4 20l6-6"/>
+    </symbol>
+    <symbol id="meta" viewBox="0 0 32 22">
+      <path d="M16 10.9C13.1 6.4 10.9 2 8 2 4.1 2 1.9 10 1.9 14.8c0 3.3 1.3 5.2 3.8 5.2 2.6 0 4.3-2 7.2-6.7l4.3-6.2C19.6 3.5 21.5 2 23.9 2c4.1 0 6.2 7.8 6.2 12.6 0 3.7-1.3 5.4-3.8 5.4-2.6 0-4.2-1.7-7-5.1L16 10.9Z" fill="none" stroke="currentColor" stroke-width="3.6"/>
+    </symbol>
+  </svg>
 
-  <!-- Static navbar -->
-  <div class=" navbar">
-    <div class="container">
-      <div class="navbar-brand">
-        <h6>Yen-Cheng Liu</h6>
+  <a class="skip" href="#work">Skip to content</a>
+  <header>
+    <div class="container bar">
+      <nav aria-label="Main">
+        <a href="#work" aria-current="location">Work</a>
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+      </nav>
+      <div class="links">
+        <a class="github" href="https://github.com/ycliu93">GitHub <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+        <a class="cv" href="assets/file/cv.pdf" target="_blank" rel="noopener">CV <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+        <a href="mailto:liuyencheng&#64;microsoft&#46;com">Email <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+        <button type="button" class="theme" aria-label="Dark mode" aria-pressed="false" hidden>
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.8 14.2A9.1 9.1 0 0 1 9.8 3.1a9.05 9.05 0 1 0 11 11.1Z"/>
+          </svg>
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20m0-16-1.6 1.6M5.6 18.4 4 20"/>
+          </svg>
+        </button>
       </div>
     </div>
-  </div>
+  </header>
 
-  <!-- +++++ Welcome Section +++++ -->
-  <div id="white">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 col-lg-offset-1 centered">
-          <img src="assets/img/user2.png" alt="Yen-Cheng Liu" height="150" width="150">
-          <h1>Yen-Cheng Liu</h1>
-  
-          <p>
-            I am a Member of Technical Staff at Microsoft AI, where I work on multimodal models, with a focus on image generation.
-            Previously, I was a Research Scientist at Meta, where I worked on generative models for image and video generation.
+  <main class="container" id="models">
+    <section id="work" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Yen-Cheng <em>Liu</em></h1>
+        <p>I work on image generation at
+          <a href="https://microsoft.ai/"><img class="mai" src="assets/img/home/mai.png" width="192" height="192" alt="">Microsoft AI</a>.
+          Previously, I helped build Movie Gen at <a href="https://ai.meta.com/"><svg class="meta" aria-hidden="true"><use href="#meta"/></svg>Meta</a>.</p>
+      </div>
+
+      <div class="gallery" role="group" aria-label="Selected work">
+        <a class="frame selected" data-source="https://microsoft.ai/news/introducing-mai-image-2-7/" aria-controls="image-27" href="assets/img/home/mai-2-7.webp">
+          <img src="assets/img/home/mai-2-7.webp" width="560" height="373" alt="A traveler with a suitcase under sweeping white arches, flanked by vintage cars" fetchpriority="high">
+          <span class="caption">
+            <span class="studio">Microsoft AI</span>
+            <span class="model">MAI-Image-2.7</span>
+          </span>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#expand"/></svg>
+        </a>
+        <a class="frame" data-source="https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/" aria-controls="image-26" href="assets/img/home/mai-2-6.webp">
+          <img src="assets/img/home/mai-2-6.webp" width="860" height="860" alt="Late afternoon light and soft shadows on the walls of a wooden hallway">
+          <span class="caption">
+            <span class="studio">Microsoft AI</span>
+            <span class="model">MAI-Image-2.6</span>
+          </span>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#expand"/></svg>
+        </a>
+        <a class="frame" data-source="https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/" aria-controls="image-25" href="assets/img/home/mai-2-5.webp" data-before="assets/img/home/mai-2-5-before.webp">
+          <img src="assets/img/home/mai-2-5.webp" width="726" height="856" alt="A garden filled with red poppies and wildflowers where a brick path used to be">
+          <span class="caption">
+            <span class="studio">Microsoft AI</span>
+            <span class="model">MAI-Image-2.5</span>
+          </span>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#expand"/></svg>
+        </a>
+        <a class="frame" data-source="https://microsoft.ai/news/introducing-mai-image-2/" aria-controls="image-2" href="assets/img/home/mai-2.webp">
+          <img src="assets/img/home/mai-2.webp" width="790" height="790" alt="Light and shadows falling across a woman's closed eyes">
+          <span class="caption">
+            <span class="studio">Microsoft AI</span>
+            <span class="model">MAI-Image-2</span>
+          </span>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#expand"/></svg>
+        </a>
+        <a class="frame movie" data-source="https://ai.meta.com/research/movie-gen/" aria-controls="movie-gen" href="assets/img/home/movie-gen.mp4">
+          <img src="assets/img/home/movie-gen.webp" width="728" height="412" alt="A baby hippo swimming beneath floating flowers">
+          <span class="caption">
+            <span class="studio">Meta</span>
+            <span class="model">Movie Gen</span>
+          </span>
+          <svg class="icon play" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M6 4.5Q6 3 7.5 4L20 11Q21.5 12 20 13L7.5 20Q6 21 6 19.5Z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="controls" id="releases">
+        <div class="work-notes" aria-live="polite" aria-atomic="true">
+          <p id="image-27">
+            <a class="project" href="https://microsoft.ai/models/mai-image-2-7/">Image editing <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a href="https://microsoft.ai/news/introducing-mai-image-2-7/"><strong>#1</strong> on Artificial Analysis <time datetime="2026-11-16">Nov 2026</time></a>
+            <a href="https://microsoft.ai/news/mai-image-2-7-debut/"><strong>#3</strong> on Arena <time datetime="2026-10-27">Oct 2026</time></a>
           </p>
-  
-          <p>
-            I received my Ph.D. from Georgia Tech, where I had the privilege of working with
-            Prof. <a href="https://www.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>.
-            My research focuses on improving the efficiency of model parameters, training data, and label annotations for computer vision and machine learning.
+          <p id="image-26">
+            <a class="project" href="https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/">Image editing <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a href="https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/"><strong>#1</strong> on Artificial Analysis <time datetime="2026-09-04">Sep 2026</time></a>
+            <a href="https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/"><strong>#2</strong> on Arena <time datetime="2026-09-04">Sep 2026</time></a>
           </p>
-  
-          <p>
-            [<a href="assets/file/cv.pdf" target="_blank">CV</a>]
-            [<a href="https://scholar.google.com/citations?user=yeAeAhsAAAAJ&hl=en" target="_blank">Google Scholar</a>]
+          <p id="image-25">
+            <a class="project" href="https://microsoft.ai/news/introducing-mai-image-2-5/">Image editing <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a href="https://www.linkedin.com/posts/artificial-analysis_microsofts-mai-image-25-ranks-2-in-text-activity-7475952174733357056-p9U2"><strong>#3</strong> on Artificial Analysis <time datetime="2026-06-25">Jun 2026</time></a>
+            <a href="https://microsoft.ai/news/introducing-mai-image-2-5/"><strong>#2</strong> on Arena <time datetime="2026-06-02">Jun 2026</time></a>
           </p>
-  
-          <p>
-            <img class="rounded" src="assets/img/email_icon.png" alt="Email" height="15" width="15">
-            liuyencheng [AT] microsoft [DOT] com
+          <p id="image-2">
+            <a class="project" href="https://microsoft.ai/news/introducing-mai-image-2/">Text to image <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a href="https://arena.ai/blog/march-2026-arena-updates"><strong>#5</strong> on Arena <time datetime="2026-03-19">Mar 2026</time></a>
+          </p>
+          <p id="movie-gen">
+            <a class="project" href="https://ai.meta.com/research/movie-gen/">Video and audio <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a href="https://ai.meta.com/research/publications/movie-gen-a-cast-of-media-foundation-models/">Core contributor <time datetime="2024-10">Oct 2024</time></a>
           </p>
         </div>
+        <button type="button" class="previous" aria-label="Previous project" hidden><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" class="next" aria-label="Next project" hidden><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
       </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <img src="assets/img/home/portrait.webp" loading="lazy" width="448" height="448" alt="Yen-Cheng Liu">
+      <div class="bio">
+        <p>I’m a Member of Technical Staff at <a href="https://microsoft.ai/">Microsoft AI</a>, where I helped build MAI-Image-2, 2.5, 2.6, and 2.7. Previously, I was a Research Scientist at Meta and a core contributor to <a href="https://ai.meta.com/research/movie-gen/">Movie Gen</a>.</p>
+        <p>I received my Ph.D. from Georgia Tech, advised by <a href="https://www.cc.gatech.edu/~zk15/">Zsolt Kira</a>. My research focused on training computer vision models with fewer parameters, examples, and human annotations.</p>
+        <div class="profiles">
+          <a href="assets/file/cv.pdf" target="_blank" rel="noopener">CV <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a href="https://scholar.google.com/citations?user=yeAeAhsAAAAJ&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a href="https://github.com/ycliu93">GitHub <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <div class="publications-heading">
+        <h2 id="publications-title">Publications</h2>
+        <div class="filters" hidden>
+          <label class="search">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+            </svg>
+            <input type="search" aria-label="Search publications" placeholder="Search publications">
+          </label>
+          <label class="year">
+            <select aria-label="Filter by year">
+              <option value="">All years</option>
+            </select>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </label>
+        </div>
+      </div>
+      <p role="status" class="results"></p>
+      <ol class="papers">
+        <li>
+          <div class="venue">Meta <time datetime="2024">2024</time></div>
+          <div>
+            <h3><a href="https://ai.meta.com/research/publications/movie-gen-a-cast-of-media-foundation-models/">Movie Gen: A Cast of Media Foundation Models</a></h3>
+            <p>Movie Gen Team · <strong>Core contributor</strong></p>
+            <div class="resources">
+              <a href="https://ai.meta.com/research/publications/movie-gen-a-cast-of-media-foundation-models/">Paper</a>
+              <a href="https://ai.meta.com/research/movie-gen/">Project</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">NeurIPS <time datetime="2023">2023</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2310.19182">Fast Trainable Projection for Robust Fine-tuning</a></h3>
+            <p>Junjiao Tian, <strong>Yen-Cheng Liu</strong>, James Seale Smith, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2310.19182">Paper</a>
+              <a href="https://github.com/GT-RIPL/FTP">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">CVPR <time datetime="2023">2023</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2303.10720">Trainable Projected Gradient Method for Robust Fine-Tuning</a></h3>
+            <p>Junjiao Tian, Xiaoliang Dai, Chih-Yao Ma, Zecheng He, <strong>Yen-Cheng Liu</strong>, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2303.10720">Paper</a>
+              <a href="https://github.com/PotatoTian/TPGM">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">ECCV <time datetime="2022">2022</time></div>
+          <div>
+            <h3><a href="assets/file/ECCV22_OSSOD.pdf">Open-set Semi-supervised Object Detection</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, Chih-Yao Ma, Xiaoliang Dai, Junjiao Tian, Peter Vajda, Zijian He, Zsolt Kira</p>
+            <div class="resources">
+              <a href="assets/file/ECCV22_OSSOD.pdf">Paper</a>
+              <a href="projects/ossod.html">Project</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">CVPR <time datetime="2022">2022</time></div>
+          <div>
+            <h3><a href="https://doi.org/10.1109/CVPR52688.2022.00959">Unbiased Teacher v2: Semi-supervised Object Detection for Anchor-free and Anchor-based Detectors</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, Chih-Yao Ma, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/CVPR52688.2022.00959">Paper</a>
+              <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Liu_Unbiased_Teacher_v2_Semi-Supervised_Object_Detection_for_Anchor-Free_and_Anchor-Based_CVPR_2022_paper.pdf">CVF</a>
+              <a href="projects/unbiasedteacher2.html">Project</a>
+              <a href="https://github.com/facebookresearch/unbiased-teacher-v2">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">ICLR <time datetime="2021">2021</time></div>
+          <div>
+            <h3><a href="https://openreview.net/forum?id=MJIve1zgR_">Unbiased Teacher for Semi-Supervised Object Detection</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, Chih-Yao Ma, Zijian He, Chia-Wen Kuo, Kan Chen, Peizhao Zhang, Bichen Wu, Zsolt Kira, Peter Vajda</p>
+            <div class="resources">
+              <a href="https://openreview.net/forum?id=MJIve1zgR_">Paper</a>
+              <a href="projects/unbiasedteacher.html">Project</a>
+              <a href="https://github.com/facebookresearch/unbiased-teacher">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">NeurIPS <time datetime="2020">2020</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2010.11820">Posterior Re-calibration for Imbalanced Datasets</a></h3>
+            <p>Junjiao Tian, <strong>Yen-Cheng Liu</strong>, Nathaniel Glaser, Yen-Chang Hsu, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2010.11820">Paper</a>
+              <a href="https://github.com/GT-RIPL/UNO-IC">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">CVPR <time datetime="2020">2020</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2006.00176">When2com: Multi-Agent Perception via Communication Graph Grouping</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, Junjiao Tian*, Nathaniel Glaser*, Zsolt Kira <small>(* equal contribution)</small></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2006.00176">Paper</a>
+              <a href="projects/multi-agent-perception.html">Project</a>
+              <a href="https://github.com/GT-RIPL/MultiAgentPerception">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">ICRA <time datetime="2020">2020</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2003.09575">Who2com: Collaborative Perception via Learnable Handshake Communication</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, Junjiao Tian, Chih-Yao Ma, Nathaniel Glaser, Chia-Wen Kuo, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2003.09575">Paper</a>
+              <a href="projects/multi-agent-perception.html">Project</a>
+              <a href="https://github.com/GT-RIPL/MultiAgentPerception">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">ICRA <time datetime="2020">2020</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/1911.05611">UNO: Uncertainty-aware Noisy-Or Multimodal Fusion for Unanticipated Input Degradation</a></h3>
+            <p>Junjiao Tian, Wesley Cheung, Nathan Glaser, <strong>Yen-Cheng Liu</strong>, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/1911.05611">Paper</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">CVPR <time datetime="2019">2019</time></div>
+          <div>
+            <h3><a href="https://doi.org/10.1109/CVPR.2019.00273">Towards Scene Understanding: Unsupervised Monocular Depth Estimation with Semantic-aware Representation</a></h3>
+            <p>Po-Yi Chen*, Alexander H. Liu*, <strong>Yen-Cheng Liu</strong>, Yu-Chiang Frank Wang <small>(* equal contribution)</small></p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/CVPR.2019.00273">Paper</a>
+              <a href="https://openaccess.thecvf.com/content_CVPR_2019/html/Chen_Towards_Scene_Understanding_Unsupervised_Monocular_Depth_Estimation_With_Semantic-Aware_Representation_CVPR_2019_paper.html">CVF</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">ICLR <time datetime="2019">2019</time></div>
+          <div>
+            <h3><a href="https://openreview.net/forum?id=HkxLXnAcFQ">A Closer Look at Few-shot Classification</a></h3>
+            <p>Wei-Yu Chen, <strong>Yen-Cheng Liu</strong>, Zsolt Kira, Yu-Chiang Frank Wang, Jia-Bin Huang</p>
+            <div class="resources">
+              <a href="https://openreview.net/forum?id=HkxLXnAcFQ">Paper</a>
+              <a href="https://sites.google.com/view/a-closer-look-at-few-shot">Project</a>
+              <a href="https://github.com/wyharveychen/CloserLookFewShot">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">NeurIPS <time datetime="2018">2018</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/1809.01361">A Unified Feature Disentangler for Multi-Domain Image Translation and Manipulation</a></h3>
+            <p>Alexander H. Liu, <strong>Yen-Cheng Liu</strong>, <a href="https://yuyingyeh.github.io/">Yu-Ying Yeh</a>, Yu-Chiang Frank Wang</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/1809.01361">Paper</a>
+              <a href="https://github.com/XenderLiu/UFDN">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">CVPR <time datetime="2018">2018</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/1705.01314">Detach and Adapt: Learning Cross-Domain Disentangled Deep Representation</a></h3>
+            <p><strong>Yen-Cheng Liu</strong>, <a href="https://yuyingyeh.github.io/">Yu-Ying Yeh</a>, Tzu-Chien Fu, Sheng-De Wang, Wei-Chen Chiu, Yu-Chiang Frank Wang</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/1705.01314">Paper</a>
+              <a href="https://github.com/ycliu93/CDRD">Code</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="venue">NeurIPS Workshops <time datetime="2018">2018</time></div>
+          <div>
+            <h3><a href="https://arxiv.org/abs/1810.12488">Re-evaluating Continual Learning Scenarios: A Categorization and Case for Strong Baselines</a></h3>
+            <p>Yen-Chang Hsu, <strong>Yen-Cheng Liu</strong>, Anita Ramasamy, Zsolt Kira</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/1810.12488">Paper</a>
+              <a href="https://github.com/GT-RIPL/Continual-Learning-Benchmark">Code</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <button type="button" class="reset" hidden>Clear filters</button>
+    </section>
+  </main>
+
+  <footer class="container">
+    <a href="mailto:liuyencheng&#64;microsoft&#46;com">liuyencheng&#64;microsoft&#46;com <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+    <div class="visitors"></div>
+    <a class="top" href="#work">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <h2 id="viewer-title"></h2>
+      <button class="close" type="button" aria-label="Close viewer" autofocus>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button>
     </div>
-  </div>
-
-  <!-- +++++ Projects Section +++++ -->
-  <div id="white">
-    <div class="container">
-
-      <h2>Selected Projects</h2>
-
-        <!-- Movie Gen -->
-        <div class="row vertical-align">
-          <div class="col-lg-3">
-            <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-                src="projects/moviegen.gif" alt="" /></a>
-          </div>
-          <div class="col-lg-8 ">
-            <h4>Movie Gen: A Cast of Media Foundation Models</h4>
-                <h7> Movie Gen Team <b>(core contributor)</b>
-              </h7> <br>
-            [<a href="https://ai.meta.com/research/movie-gen/" target="_blank">Project Page</a>] [<a href="https://ai.meta.com/research/publications/movie-gen-a-cast-of-media-foundation-models/" target="_blank">Paper</a>]
-            <br>
-  
-          </div>
-        </div>
-  
-        <center>
-          <hr width="100%">
-        </center>
-      
-      
-      <!-- NeurIPS' 23 FTP -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-              src="projects/neurips23_assets/method.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Fast Trainable Projection for Robust Fine-tuning</h4>
-          <h7>Conference on Neural Information Processing Systems <b>
-              <font color="#2974a6">(NeurIPS)</font></b>, 2023</h7><br>
-              <h7>  Junjiao Tian, <b>Yen-Cheng Liu</b>, James Seale Smith, Zsolt Kira.
-            </h7> <br>
-          [<a href="https://arxiv.org/abs/2310.19182" target="_blank">Paper</a>] [<a href="https://github.com/GT-RIPL/FTP" target="_blank">Code</a>] <br>
-
-        </div>
-      </div>
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-      <!-- CVPR' 23 TPGM -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-              src="projects/cvpr23.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Trainable Projected Gradient Method for Robust Fine-Tuning</h4>
-          <h7>Conference on Computer Vision and Pattern Recognition <b>
-              <font color="#2974a6">(CVPR)</font></b>, 2023</h7><br>
-          <h7> Junjiao Tian, Xiaoliang Dai, Chih-Yao Ma, Zecheng He, <b>Yen-Cheng Liu</b>, Zsolt Kira
-          </h7> <br>
-          [<a href="https://arxiv.org/abs/2303.10720" target="_blank">Paper</a>] [<a href="https://github.com/PotatoTian/TPGM" target="_blank">Code</a>]<br>
-
-        </div>
-      </div>
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-
-      <!-- NeurIPS' 22 Polyhistor -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-              src="projects/neurips22_assets/method.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Polyhistor: Parameter-Efficient Multi-Task Adaptation for Dense Vision Tasks</h4>
-          <h7>Conference on Neural Information Processing Systems <b>
-              <font color="#2974a6">(NeurIPS)</font></b>, 2022</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira
-          </h7> <br>
-          [<a href="https://arxiv.org/pdf/2210.03265.pdf" target="_blank">Paper</a>] [<a href="projects/polyhistor.html" target="_blank">Project Page</a>] <br>
-
-        </div>
-      </div>
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-      <!-- ECCV ' 22 OSSOD -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="assets/file/ECCV22_OSSOD.pdf" target="_blank"><img class="img-responsive"
-              src="assets/img/project/eccv2022.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Open-set Semi-supervised Object Detection</h4>
-          <h7>European Conference on Computer Vision <b>
-              <font color="#2974a6">(ECCV)</font></b>, 2022</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Chih-Yao Ma, Xiaoliang Dai, Junjiao Tian, Peter Vajda, Zijian He, Zsolt Kira
-          </h7> <br>
-          [<a href="assets/file/ECCV22_OSSOD.pdf" target="_blank">Paper</a>] [<a href="projects/ossod.html" target="_blank">Project Page</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-
-      <!-- CVPR ' 22 UTv2 -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://openaccess.thecvf.com/content/CVPR2022/papers/Liu_Unbiased_Teacher_v2_Semi-Supervised_Object_Detection_for_Anchor-Free_and_Anchor-Based_CVPR_2022_paper.pdf" target="_blank"><img class="img-responsive"
-              src="assets/img/project/cvpr2022.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Unbiased Teacher v2: Semi-supervised Object Detection for Anchor-free and Anchor-based Detectors</h4>
-          <h7>IEEE / CVF Computer Vision and Pattern Recognition Conference <b>
-              <font color="#2974a6">(CVPR)</font></b>, 2022</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Chih-Yao Ma, Zsolt Kira
-          </h7> <br>
-          [<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Liu_Unbiased_Teacher_v2_Semi-Supervised_Object_Detection_for_Anchor-Free_and_Anchor-Based_CVPR_2022_paper.pdf" target="_blank">Paper</a>] [<a href="projects/unbiasedteacher2.html" target="_blank">Project Page</a>] [<a href="https://github.com/facebookresearch/unbiased-teacher-v2" target="_blank">Code</a>]<br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-      <!-- ICLR ' 21 UT -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://openreview.net/forum?id=MJIve1zgR_" target="_blank"><img class="img-responsive"
-              src="assets/img/project/iclr2021.gif" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Unbiased Teacher for Semi-Supervised Object Detection</h4>
-          <h7>International Conference on Learning Representations <b>
-              <font color="#2974a6">(ICLR)</font></b>, 2021</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Chih-Yao Ma, Zijian He, Chia-Wen Kuo, Kan Chen, Peizhao Zhang, Bichen Wu, Zsolt
-            Kira, Peter Vajda
-          </h7> <br>
-          [<a href="https://openreview.net/forum?id=MJIve1zgR_" target="_blank">Paper</a>] [<a href="projects/unbiasedteacher.html" target="_blank">Project Page</a>] [<a href="https://github.com/facebookresearch/unbiased-teacher" target="_blank">Code</a>]<br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- NIPS ' 20 imbalance -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green"
-            href="http://papers.nips.cc/paper/7525-a-unified-feature-disentangler-for-multi-domain-image-translation-and-manipulation"
-            target="_blank"><img class="img-responsive" src="assets/img/project/nips2020.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Posterior Re-calibration for Imbalanced Datasets</h4>
-          <h7>Conference on Neural Information Processing Systems <b>
-              <font color="#2974a6">(NeurIPS)</font></b>, 2020</h7><br>Junjiao Tian, <h7><b>Yen-Cheng Liu</b>, Nathaniel Glaser, Yen-Chang Hsu, Zsolt Kira</h7> <br>
-          [<a href="https://arxiv.org/abs/2010.11820" target="_blank">Paper</a>] [<a
-            href="https://github.com/GT-RIPL/UNO-IC" target="_blank">Code</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- CVPR ' 20 when -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive" src="assets/img/project/cvpr20.png"
-              alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>When2com: Multi-Agent Perception via Communication Graph Grouping</h4>
-          <h7>IEEE Conference on Computer Vision and Pattern Recognition <b>
-             <font color="#2974a6">(CVPR)</font></b>, 2020</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Junjiao Tian*, Nathaniel Glaser*, Zsolt Kira </h7> (* indicates equal contribution)
-          <br>
-          [<a href="projects/multi-agent-perception.html" target="_blank">Project Page</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- ICRA ' 20 who -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-              src="assets/img/project/icra20who.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Who2com: Collaborative Perception via Learnable Handshake Communication</h4>
-          <h7>International Conference on Robotics and Automation <b>
-              <font color="#2974a6">(ICRA)</font></b>, 2020</h7><br>
-          <h7> <b>Yen-Cheng Liu</b>, Junjiao Tian, Chih-Yao Ma, Nathaniel Glaser, Chia-Wen Kuo, Zsolt Kira </h7> <br>
-          [<a href="https://arxiv.org/abs/2003.09575" target="_blank">Paper</a>] [<a
-            href="projects/multi-agent-perception.html" target="_blank">Project Page</a>]
-          <br>
-        </div>
-      </div><!-- /row -->
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- ICRA ' 20 uncertainty -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive"
-              src="assets/img/project/icra20uno.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>UNO: Uncertainty-aware Noisy-Or Multimodal Fusion for Unanticipated Input Degradation</h4>
-          <h7>International Conference on Robotics and Automation <b>
-              <font color="#2974a6">(ICRA)</font></b>, 2020</h7><br>
-          <h7>Junjiao Tian, Wesley Cheung, Nathan Glaser, <b>Yen-Cheng Liu</b>, Zsolt Kira </h7> <br>
-          [<a href="https://arxiv.org/abs/1911.05611" target="_blank">Paper</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- CVPR ' 19 Scene -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="" target="_blank"><img class="img-responsive" src="assets/img/project/cvpr19.gif"
-              alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Towards Scene Understanding: Unsupervised Monocular Depth Estimation with Semantic-aware Representation
-          </h4>
-          <h7>IEEE Conference on Computer Vision and Pattern Recognition <b>
-              <font color="#2974a6">(CVPR)</font></b>, 2019</h7><br>
-          <h7>Po-Yi Chen*, Alexander H. Liu*, <b>Yen-Cheng Liu</b>, Yu-Chiang Frank Wang </h7> (* indicates equal
-          contribution) <br>
-          [<a
-            href="http://openaccess.thecvf.com/content_CVPR_2019/html/Chen_Towards_Scene_Understanding_Unsupervised_Monocular_Depth_Estimation_With_Semantic-Aware_Representation_CVPR_2019_paper.html"
-            target="_blank">Paper</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- ICLR ' 19 Closer -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://arxiv.org/abs/1705.01314" target="_blank"><img class="img-responsive"
-              src="assets/img/project/iclr19.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>A Closer Look at Few-shot Classification</h4>
-          <h7>International Conference on Learning Representations <b>
-              <font color="#2974a6">(ICLR)</font></b>, 2019</h7><br>
-          <h7>Wei-Yu Chen, <b>Yen-Cheng Liu</b>, Zsolt Kira, Yu-Chiang Frank Wang, Jia-Bin Huang</h7> <br>
-          [<a href="https://sites.google.com/view/a-closer-look-at-few-shot" target="_blank">Project Page</a>][<a
-            href="https://openreview.net/forum?id=HkxLXnAcFQ" target="_blank">Paper</a>] [<a
-            href="https://github.com/wyharveychen/CloserLookFewShot" target="_blank">Code</a>]<br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- NIPS ' 18 detach -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green"
-            href="http://papers.nips.cc/paper/7525-a-unified-feature-disentangler-for-multi-domain-image-translation-and-manipulation"
-            target="_blank"><img class="img-responsive" src="assets/img/project/nips18.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>A Unified Feature Disentangler for Multi-Domain Image Translation and Manipulation</h4>
-          <h7>Conference on Neural Information Processing Systems <b>
-              <font color="#2974a6">(NeurIPS)</font></b>, 2018</h7><br>Alexendar Liu,
-          <h7><b>Yen-Cheng Liu</b>, <a href="https://yuyingyeh.github.io/" target="_blank">Yu-Ying Yeh</a>, Yu-Chiang
-            Frank Wang</h7> <br>
-          [<a href="https://arxiv.org/abs/1809.01361" target="_blank">Paper</a>] [<a
-            href="https://github.com/XenderLiu/UFDN" target="_blank">Code</a>] <br>
-
-        </div>
-      </div><!-- /row -->
-
-      <center>
-        <hr width="100%">
-      </center>
-
-
-      <!-- CVPR ' 18 detach -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://arxiv.org/abs/1705.01314" target="_blank"><img class="img-responsive"
-              src="assets/img/project/cvpr18.gif" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Detach and Adapt: Learning Cross-Domain Disentangled Deep Representation</h4>
-          <h7>IEEE Conference on Computer Vision and Pattern Recognition <b>
-              <font color="#2974a6">(CVPR)</font></b>, 2018
-            </h7><br>
-          <h7><b>Yen-Cheng Liu</b>, <a href="https://yuyingyeh.github.io/" target="_blank">Yu-Ying Yeh</a>, Tzu-Chien
-            Fu, Sheng-De Wang, Wei-Chen Chiu, Yu-Chiang Frank Wang</h7> <br>
-          [<a href="https://arxiv.org/abs/1705.01314" target="_blank">Paper</a>] [<a
-            href="https://github.com/ycliu93/CDRD" target="_blank">Code</a>]<br>
-
-        </div>
-      </div><!-- /row -->
-      <center>
-        <hr width="100%">
-      </center>
-
-
-
-
-      <!-- NIPSWÍ 18 CL -->
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://arxiv.org/abs/1804.09347" target="_blank"><img class="img-responsive"
-              src="assets/img/project/nipsw18.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Re-evaluating Continual Learning Scenarios: A Categorization and Case for Strong Baselines </h4>
-          <h7>Conference on Neural Information Processing Systems Workshops <b>(NeurIPS Workshops)</b>, 2018</h7><br>
-          <h7>Yen-Chang Hsu, <b>Yen-Cheng Liu</b>, Anita Ramasamy, Zsolt Kira</h7> <br>
-          [<a href="https://arxiv.org/abs/1810.12488" target="_blank">Paper</a>] [<a
-            href="https://github.com/GT-RIPL/Continual-Learning-Benchmark" target="_blank">Code</a>] <br>
-        </div>
-      </div><!-- /row -->
-
-
-      <center>
-        <hr width="100%">
-      </center>
-
-      <!-- CVPRW 18 Reid
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green" href="https://arxiv.org/abs/1804.09347" target="_blank"><img class="img-responsive"
-              src="assets/img/project/cvprw_reid.jpg" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Adaptation and Re-Identification Network: An Unsupervised Deep Transfer Learning Approach to Person
-            Re-Identification </h4>
-          <h7>IEEE Conference on Computer Vision and Pattern Recognition Workshops <b>(CVPR'18 Workshops)</b></h7><br>
-          <h7><a href="https://yujheli.github.io/" target="_blank">Yu-Jhe Li</a>, Fu-En Yang, <b>Yen-Cheng Liu</b>, <a
-              href="https://yuyingyeh.github.io/" target="_blank">Yu-Ying Yeh</a>, Xiaofei Du, Yu-Chiang Frank Wang</h7>
-          <br>
-          [<a href="https://arxiv.org/abs/1804.09347" target="_blank">arXiv</a>] <br>
-        </div>
-      </div> /row -->
-
-      <!-- CVPRW 18 Deep Global 
-      <div class="row vertical-align">
-        <div class="col-lg-3">
-          <a class="zoom green"
-            href="http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w4/Kuo_Deep_Aggregation_Net_CVPR_2018_paper.pdf"
-            target="_blank">
-            <img class="img-responsive" src="assets/img/project/cvprw18_deepglobal.png" alt="" /></a>
-        </div>
-        <div class="col-lg-8 ">
-          <h4>Deep Aggregation Net for Land Cover Classification</h4>
-          <h7>IEEE Conference on Computer Vision and Pattern Recognition Workshops <b>(CVPR'18 Workshops)</b></h7><br>
-          <h7>Tzu-Sheng Kuo, Keng-Sen Tseng, Jia-Wei Yan, <b>Yen-Cheng Liu</b>, Yu-Chiang Frank Wang</h7> <br>
-        </div>
-      </div> /row -->
-
-
-    </div> <!-- /container -->
-  </div><!-- /white -->
-
-
-  <!-- +++++ Projects Section +++++ -->
-  <!-- <div id="grey">
-    <div class="container">
-      <h2>Side Projects</h2>
- -->
-
-      <!-- +++++ Robotics +++++ -->
-      <!-- <div class="row vertical-align">
-        <div class="col-lg-6  ">
-          <h4>Jenga Builder</h4>
-          <h7>Collaborator: Kilian Contamain, Edwinn Gamborino, Da-Wei Liu</h7> <br>
-          <div style="text-align: justify">
-            <small>The proposed system aim at rebuilding a Jenga® tower from a randomly positioned and relatively large
-              set of pieces in a surface using only one RGB camera and a 6-DOF robotic manipulator </small>
-          </div>
-        </div>
-
-        <div class="col-lg-6 ">
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/lEt5kOAXQ2A?rel=0&amp;showinfo=0"
-            frameborder="0" gesture="media" allow="encrypted-media" allowfullscreen></iframe>
-        </div>
-      </div><!-- /row -->
-
-      <br>
-      <!-- <center>
-        <hr width="100%">
-      </center><br>
- -->
-
-    <!-- </div> <!-- /container -->
-  <!-- </div>/white --> --> -->
-
-
-
-
-  <!-- +++++ Education Section +++++ -->
-  <!-- <div id="grey">
-    <div class="container">
-      <div class="row centered">
-        <div class="col-lg-2">
-        </div> -->
-
-        <!-- <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/fb.png" alt="" align="" height="150" width="150" />
-          <p>Research Intern<br>Facebook Research<br>May '20 - Aug '20</p>
-        </div> -->
-
-
-        <!-- <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/gt.png" alt="" align="" height="150" width="150" />
-          <p>Ph.D. Student in ML<br>Georgia Tech<br>Aug '18 - Present</p>
-        </div>
-
-
-
-        <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/ntu.png" alt="" align="" height="150" width="150" />
-          <p>M.S. in EE<br>NTU<br>Sep '15 - June '17</p>
-        </div>
- -->
-
-        <!-- <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/as.png" alt="" align="" height="150" width="150" />
-          <p>Graduate Research <br>Academia Sinica<br>May '16 - June '17</p>
-        </div> -->
-
-
-        <!-- <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/TUM.png" alt="" align="" height="150" width="150" />
-          <p>Erasmus Program <br>TU München<br>Sep '14 - Mar '15</p>
-
-        </div>
-
-
-        <div class="col-lg-2">
-          <img class="rounded" src="assets/img/school/nctu.png" alt="" align="" height="150" width="150" />
-          <p>B.S. in ECE<br>NCTU<br>Sep '11 - June '15</p>
-
-        </div>
-      </div>
-
-    </div><!-- /container -->
-  <!-- </div>/white --> -->
-
-
-
-  <!-- +++++ Footer Section +++++ -->
-
-  <div id="footer">
-    <div class="container">
-      <div class="row centered">
-
-        <div class="col-lg-2 col-lg-offset-5">
-
-          <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=a&t=n&d=AlykiyJERn5mzH15z97rDSgBmOvbzSPpU2Gq2OB2-tw&co=2f2f2f&ct=ffffff&cmo=ffb6b6&cmn=bbdfff"></script>
-
-
-        </div>
-      </div>
-
+    <div class="viewer-media">
+      <img alt="">
+      <video muted playsinline loop controls preload="none" aria-label="Movie Gen video samples" hidden>
+        <source src="assets/img/home/movie-gen.mp4" type="video/mp4">
+      </video>
     </div>
-  </div>
-
-
-
-
-  <!-- Bootstrap core JavaScript
-    ================================================== -->
-  <!-- Placed at the end of the document so the pages load faster -->
-  <script src="assets/js/bootstrap.min.js"></script>
-
-
+    <div class="viewer-bar">
+      <a class="source">Source <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+      <button class="compare" type="button" hidden>Show original</button>
+      <button type="button" class="previous" aria-label="Previous project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" class="next" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
 </body>
-
 </html>
