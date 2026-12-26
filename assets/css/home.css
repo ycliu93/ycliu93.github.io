@@ -186,7 +186,7 @@ h1, h2 {
 }
 
 h1 {
-  font-size: clamp(56px, 6.4vw, 96px);
+  font-size: clamp(32px, 24px + 2.5vw, 60px);
   margin: 0 0 -.1em -.045em;
   letter-spacing: -.049em;
   word-spacing: .035em;
@@ -470,7 +470,7 @@ dialog::backdrop { background: #090a09c9; }
   nav, .links { gap: clamp(16px, 4vw, 24px); }
   .links .github { display: none; }
   .intro { display: block; padding: 50px 0 32px; }
-  h1 { font-size: clamp(40px, 11.5vw, 56px); margin-bottom: 15px; }
+  h1 { margin-bottom: 15px; }
   .intro p { font-size: clamp(16px, 3.9vw, 18px); max-width: 29em; }
 
   .gallery {
